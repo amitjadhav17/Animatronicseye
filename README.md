@@ -1,61 +1,14 @@
-# Animatronics Eye with AI Assistance 
-Built animatronic eyes that mimic natural human eye movement using servos, sensors, and Arduino for real-time control. Integrated an AI assistant to understand speech and trigger emotion-based eye responses, making the system interactive, expressive, and lifelike rather than mechanical.
+# ai-assistant-with-animatronics
+![WhatsApp Image 2025-06-19 at 21 26 19_804836a7](https://github.com/user-attachments/assets/a22b006c-45b1-4e74-840d-5cef856f2e5d)
+# 🤖 AI Assistant with Animatronic Eyes
 
+This project is an intelligent AI-powered assistant integrated with 3D-printed animatronic eyes that mimic human emotions and communicate through speech. The system combines hardware (Arduino + servos) and software (Python + speech processing) to create a lifelike, expressive, and interactive assistant.
 
-🧠 AI-Driven Animatronic Eye System
+## 👁️ Key Features
 
-This project brings robotics and AI together to animate lifelike eyes that mimic human behavior. The system blinks, tracks, and shifts gaze naturally using servos, while an Arduino handles real-time actuation. The magic comes from the Groq API, which processes speech input and drives emotion-based eye expressions. Instead of random motion, the eyes react to voice tone, context, and intent, making the system feel aware and expressive.
+- 🎭 **Emotion Display**: Eyes can express emotions like happy, sad, surprised, angry, and curious through movement and eyelid control.
+- 🧠 **AI Assistant**: Responds to voice commands using natural language processing.
+- 🔊 **Human-like Speech**: Uses text-to-speech to talk back with a lifelike voice.
+- 🔄 **Serial Communication**: Python communicates with Arduino over serial to control servos.
+- 🧩 **Custom 3D Printed Eyes**: Designed and printed for a realistic human-eye appearance.
 
-
-🚀 Key Features
-
-Smooth blinking, gaze tracking, and emotion-based eye motion
-
-Arduino-controlled servos for real-time precision
-
-Groq-powered speech understanding and response logic
-
-Dynamic expression mapping (excited, neutral, surprised, listening, etc.)
-
-Natural movement instead of robotic twitching
-
-
-🛠️ Tech Stack
-
-Component	Details
-
-Microcontroller	Arduino Uno
-
-AI	Groq API
-
-Actuators	SG90 / MG90S micro-servos
-
-Language	Embedded C (Arduino) + Python (AI interface)
-
-Software	Arduino IDE, Python, Groq SDK
-
-
-⚙️ How It Works
-
-Arduino generates servo angles and motion profiles
-
-Microphone input → Groq API → sentiment + intent processing
-
-Expression table maps text/emotion → servo behavior
-
-Output triggers smooth life-like eye animation
-
-
-📈 Future Upgrades
-
-Face tracking + camera input
-
-OLED / LCD pupils for deeper emotion expression
-
-Head tilt + facial muscle animatronics
-
-Fully wireless version
-
-🎥 Demo
-
-https://youtube.com/shorts/jI5ThBmOwF8?feature=shared
